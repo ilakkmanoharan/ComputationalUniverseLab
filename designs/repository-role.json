@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "family": "UNIVERSE",
+  "role": "lab",
+  "visibility": "public",
+  "book": "ComputationalUniverseResearch",
+  "cutover": "staged",
+  "legacy_authority_preserved": true
+}
