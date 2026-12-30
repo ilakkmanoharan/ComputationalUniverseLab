@@ -1,0 +1,137 @@
+{
+  "schema": "research-observability.v1",
+  "family": "UNIVERSE",
+  "observed_at": "2026-12-30T19:38:25.276Z",
+  "coverage_complete": false,
+  "nodes": [
+    {
+      "kind": "conjecture",
+      "id": "CU-CAND-20261230-01",
+      "parent": "WORLD-VECTOR-DATABASE",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CU-CAND-20261230-01.O01",
+      "parent": "CU-CAND-20261230-01",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CU-CAND-20261230-01.O02",
+      "parent": "CU-CAND-20261230-01",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "objective",
+      "id": "CU-CAND-20261230-01.O03",
+      "parent": "CU-CAND-20261230-01",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "id": "WORLD-VECTOR-DATABASE",
+      "kind": "theory",
+      "parent": null,
+      "status": "open",
+      "visibility": "public",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md"
+    },
+    {
+      "kind": "reduction",
+      "id": "CU-CAND-20261230-01.O01.R01",
+      "parent": "CU-CAND-20261230-01.O01",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O01.R01.H01",
+      "parent": "CU-CAND-20261230-01.O01.R01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O01.R01.H02",
+      "parent": "CU-CAND-20261230-01.O01.R01",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "CU-CAND-20261230-01.O02.R02",
+      "parent": "CU-CAND-20261230-01.O02",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O02.R02.H01",
+      "parent": "CU-CAND-20261230-01.O02.R02",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O02.R02.H02",
+      "parent": "CU-CAND-20261230-01.O02.R02",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "reduction",
+      "id": "CU-CAND-20261230-01.O03.R03",
+      "parent": "CU-CAND-20261230-01.O03",
+      "status": "proposed",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O03.R03.H01",
+      "parent": "CU-CAND-20261230-01.O03.R03",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "hypothesis",
+      "id": "CU-CAND-20261230-01.O03.R03.H02",
+      "parent": "CU-CAND-20261230-01.O03.R03",
+      "status": "open",
+      "source": "https://github.com/ilakkmanoharan/ComputationalUniverseLab/blob/83746c112e7b57110e421694a2f7e69faad455e0/research/conjectures/CU-CAND-20261230-01.md",
+      "visibility": "public"
+    }
+  ],
+  "repositories": [
+    {
+      "role": "lab",
+      "pr_total": 0,
+      "pr_open": 0,
+      "pr_closed": 0,
+      "search_incomplete": false,
+      "source_head": "83746c112e7b57110e421694a2f7e69faad455e0",
+      "workflow_runs_total": 0,
+      "latest_run": null,
+      "worker_enabled": null
+    }
+  ],
+  "history_metrics": {},
+  "automations": [],
+  "role": "lab",
+  "visibility": "public"
+}
